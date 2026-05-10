@@ -1,0 +1,89 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ── Environment / secrets ──────────────────────────────────────────────────────
+.env
+# .env.example is intentionally NOT ignored — it's safe to commit (no real keys)
+
+# ── ML model artifacts ─────────────────────────────────────────────────────────
+# The trained model is large and machine-specific — regenerate with train.py
+ml/model/artifacts/*.pkl
+ml/model/artifacts/*.joblib
+ml/model/artifacts/*.bin
+# Keep the artifacts/ folder itself (via .gitkeep)
+!ml/model/artifacts/.gitkeep
+
+# ── HuggingFace model cache ────────────────────────────────────────────────────
+# Downloaded automatically on first run — do NOT commit (260 MB+)
+.cache/
+~/.cache/huggingface/
+
+# ── Database ───────────────────────────────────────────────────────────────────
+# SQLite DB is runtime state — regenerated automatically
+data/*.db
+data/*.db-shm
+data/*.db-wal
+# Keep the data/ folder
+!data/.gitkeep
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── Build / packaging ─────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Docker volumes (if you ever add named volumes) ────────────────────────────
+docker-volumes/
